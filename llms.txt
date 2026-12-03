@@ -1,6 +1,6 @@
 # Arik Leon Grinberg (אריק לאון גרינברג)
 
-> Yoga therapist and meditation teacher. Brain science, meditation and yoga: inner calm, energy and focus in a noisy world. Arik Leon Grinberg, yoga therapist and meditation teacher: an online course on balancing brain hormones, talks on the brain, yoga and retreats.
+> Yoga therapist, lecturer and meditation teacher. Brain science, meditation and yoga: inner calm, energy and focus in a noisy world. Arik Leon Grinberg, yoga therapist, lecturer and meditation teacher: an online course on balancing brain hormones, talks on the brain, yoga and retreats.
 
 I’m Arik Leon Grinberg, a certified yoga therapist and a guest lecturer at the Cinematheque.
 For more than 15 years I have been studying and practicing ways from yoga, Buddhism, therapy and brain research to feel better in body and mind in the Western world we live in.
@@ -16,9 +16,11 @@ Teaching languages: he. The site is in Hebrew (default) and English (/en/).
 - [About: yoga teacher, FitFulness creator](https://arikleongrinberg.com/en/about/): Arik Leon Grinberg, yoga teacher and creator of FitFulness: vinyasa yoga, transitions and handstands, mindfulness and retreats at Beit Oren.
 - [Meditation and brain hormones course](https://arikleongrinberg.com/en/course/): An online course (in Hebrew) on balancing dopamine, serotonin, oxytocin and endorphins with meditation: 33 short lessons over 4 weeks, at your own pace.
 - [A talk on the brain for teams](https://arikleongrinberg.com/en/lectures/): An engaging talk on brain hormones (dopamine, serotonin, oxytocin) and meditation for companies and communities, as given at the Cinematheque.
-- [אודות: מורה ליוגה ויוצר FitFulness](https://arikleongrinberg.com/about/): אריק לאון גרינברג, מורה ליוגה ויוצר ערוץ FitFulness: יוגה ויניאסה, מעברים ועמידות ידיים, מיינדפולנס וריטריטים בבית אורן.
+- [Yoga and meditation retreats](https://arikleongrinberg.com/en/retreats/): Yoga and meditation retreats at Beit Oren on Mount Carmel: a weekend of yoga, meditation, breathing, dance and special workshops, with good food.
+- [אודות: יוגה תרפיסט ומורה למדיטציה](https://arikleongrinberg.com/about/): אריק לאון גרינברג, יוגה תרפיסט, מרצה ומורה למדיטציה: מורה ליוגה אשטנגה ויניאסה, מאמן כושר מוסמך, מרצה אורח בסינמטק ויוצר FitFulness.
 - [קורס מדיטציה ואיזון הורמוני המוח](https://arikleongrinberg.com/course/): קורס דיגיטלי לאיזון דופמין, סרוטונין, אוקסיטוצין ואנדורפינים בשילוב מדיטציה: 33 שיעורים קצרים, 4 שבועות, ללמוד בקצב שלך מכל מקום.
 - [הרצאה על המוח לארגונים](https://arikleongrinberg.com/lectures/): הרצאה חווייתית על הורמוני המוח (דופמין, סרוטונין, אוקסיטוצין) ומדיטציה, לחברות, ועדי עובדים וקהילות. כמו בהרצאות של אריק בסינמטק.
+- [ריטריט יוגה ומדיטציה בבית אורן](https://arikleongrinberg.com/retreats/): ריטריט יוגה ומדיטציה בבית אורן שבכרמל: סוף שבוע של יוגה, מדיטציה, נשימות, ריקוד וסדנאות מיוחדות, עם אוכל טוב ואנשים טובים.
 - [Contact](https://arikleongrinberg.com/en/contact/): Contact Arik Leon Grinberg: book a talk on the brain for your organization, ask about the online course, yoga classes and retreats.
 
 ## Blog posts (Hebrew)
