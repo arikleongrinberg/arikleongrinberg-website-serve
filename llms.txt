@@ -41,6 +41,8 @@ Teaching languages: he, en. The site is in Hebrew (default) and English (/en/).
 
 ## Blog posts (English and Hebrew)
 
+- [When did we stop saying hello?](https://arikleongrinberg.com/en/blog/when-did-we-stop-saying-hello/) (2026-12-17): A reception area full of people, and nobody says a word. On screens and headphones, attention and human connection, and the value of a simple hello.
+- [מתי הפסקנו להגיד שלום?](https://arikleongrinberg.com/blog/when-did-we-stop-saying-hello/) (2026-12-17): אזור קבלה מלא אנשים, ואף אחד לא מוציא מילה. על מסכים ואוזניות, על קשב וקשר אנושי, ועל הערך של שלום, מבט וחיוך בלי שום סיבה מיוחדת.
 - [Why does scrolling make us suffer? Dopamine and attachment in Buddhism](https://arikleongrinberg.com/en/blog/scrolling-attachment-buddhism/) (2026-12-03): Buddhists taught that attachment creates suffering. Phone scrolling shows exactly how: dopamine peaks, a crash, addiction, and how to return to balance.
 - [למה גלילה בטלפון גורמת לסבל? דופמין והיאחזות בבודהיזם](https://arikleongrinberg.com/blog/scrolling-attachment-buddhism/) (2026-12-03): הבודהיסטים לימדו שההיאחזות יוצרת סבל. הגלילה בטלפון מראה בדיוק איך: פיקים של דופמין, נפילה, התמכרות, ואיך מחזירים את המוח לאיזון.
 - [Yoga therapy training: what I learned in a year with Tzipi Negev](https://arikleongrinberg.com/en/blog/yoga-therapy-training/) (2026-11-28): I finished a year of yoga therapy training (350 hours) with Tzipi Negev. What yoga therapy is, how the body remembers, and how we release old patterns.
