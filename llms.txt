@@ -1,6 +1,6 @@
 # Arik Leon Grinberg (אריק לאון גרינברג)
 
-> Yoga therapist, lecturer and meditation teacher. Brain science, meditation and yoga: inner calm, energy and focus in a noisy world. Arik Leon Grinberg: yoga, fitness, meditation and mindfulness for calm and a balanced brain. Online course, talks on the brain, retreats and Zoom sessions.
+> Personal trainer, yoga teacher, yoga therapist and lecturer. Brain science, meditation and yoga: inner calm, energy and focus in a noisy world. Arik Leon Grinberg: yoga, fitness, meditation and mindfulness for calm and a balanced brain. Online course, talks on the brain, retreats and Zoom sessions.
 
 I’m Arik Leon Grinberg, a certified yoga therapist and a guest lecturer at the Cinematheque.
 For more than 15 years I have been studying and practicing ways from yoga, Buddhism, therapy and brain research to feel better in body and mind in the Western world we live in.
@@ -16,23 +16,29 @@ Teaching languages: he, en. The site is in Hebrew (default) and English (/en/).
 - [Home (Hebrew)](https://arikleongrinberg.com/)
 - [Home (English)](https://arikleongrinberg.com/en/)
 - [About: yoga and meditation teacher](https://arikleongrinberg.com/en/about/): Arik Leon Grinberg: yoga therapist, Ashtanga and vinyasa teacher, certified fitness trainer, mindfulness teacher and Tel Aviv Cinematheque guest lecturer.
+- [Yoga and movement for companies](https://arikleongrinberg.com/en/company-yoga/): Yoga and movement classes for teams, anywhere in Israel or on Zoom: 60 to 90 minutes, one-off or regular, in English or Hebrew, beginners welcome.
 - [Meditation and brain hormones course](https://arikleongrinberg.com/en/course/): An online course (in Hebrew) on balancing dopamine, serotonin, oxytocin and endorphins with meditation: 33 short lessons over 4 weeks, at your own pace.
 - [How to balance dopamine: simple guide](https://arikleongrinberg.com/en/dopamine/): How to balance dopamine in everyday life: what it is, what throws it off, why it is so hard to stop scrolling, and 7 simple habits you can start today.
 - [Bio-hacking brain hormones: workshop](https://arikleongrinberg.com/en/lectures/): Bio-hacking your brain hormones: an engaging workshop for employees with mindfulness, movement and breathing. More focus, less stress. In person or on Zoom.
 - [Meditation and Buddhism podcast (Hebrew)](https://arikleongrinberg.com/en/podcast/): Ten short talks in Hebrew by Arik Leon Grinberg on meditation, mindfulness, Buddhism and psychology: anger, craving, tiredness, flow and letting go.
 - [Privacy policy](https://arikleongrinberg.com/en/privacy/): What information Arik Leon Grinberg’s website collects, what it is used for, who receives it, which cookies run here, and how to see, correct or delete it.
 - [Yoga and meditation retreats](https://arikleongrinberg.com/en/retreats/): Yoga and meditation retreats at Beit Oren on Mount Carmel: a weekend of yoga, meditation, breathing, dance and special workshops, with good food.
+- [Yoga therapy and trauma](https://arikleongrinberg.com/en/yoga-therapy/): Yoga therapy with Arik Leon Grinberg, in Ramat Gan or on Zoom: gentle one-to-one work through body and breath, for pain, rehabilitation and trauma.
+- [Yoga workshops for studios abroad](https://arikleongrinberg.com/en/yoga-workshops-abroad/): Invite Arik Leon Grinberg to teach at your studio, retreat or festival: inversions and transitions, movement, and meditation workshops, in English.
 - [Zoom classes: yoga, fitness, meditation](https://arikleongrinberg.com/en/zoom/): Private and small-group Zoom sessions with Arik Leon Grinberg: yoga, fitness, meditation and yoga therapy, from anywhere at flexible hours.
 - [Online fitness training on Zoom](https://arikleongrinberg.com/en/zoom-fitness/): Live fitness training on Zoom with certified trainer Arik Leon Grinberg: strength and movement with body weight, breathing and focus, no equipment needed.
 - [Mindfulness and meditation on Zoom](https://arikleongrinberg.com/en/zoom-mindfulness/): Live mindfulness and meditation sessions on Zoom with Arik Leon Grinberg, beginners welcome: breathing, focus and simple tools for a busy mind.
 - [Online yoga on Zoom: private classes](https://arikleongrinberg.com/en/zoom-yoga/): Live online yoga on Zoom with yoga therapist Arik Leon Grinberg: Ashtanga, vinyasa and yoga therapy for every level, with real-time corrections.
 - [אודות: יוגה תרפיסט ומורה למדיטציה](https://arikleongrinberg.com/about/): אריק לאון גרינברג, יוגה תרפיסט, מרצה ומורה למדיטציה: מורה ליוגה אשטנגה ויניאסה, מאמן כושר מוסמך, מרצה אורח בסינמטק ויוצר FitFulness.
+- [יוגה ומובמנט לחברות](https://arikleongrinberg.com/company-yoga/): שיעורי יוגה ומובמנט לעובדים, בכל הארץ או בזום: שיעור של שעה עד שעה וחצי לצוות, חד־פעמי או קבוע, גם למי שלא תרגל אף פעם.
 - [קורס מיינדפולנס למתחילים ואיזון דופמין](https://arikleongrinberg.com/course/): קורס דיגיטלי לאיזון דופמין, סרוטונין, אוקסיטוצין ואנדורפינים בשילוב מדיטציה: 33 שיעורים קצרים, 4 שבועות, ללמוד בקצב שלך מכל מקום.
 - [איך לאזן דופמין? מדריך פשוט](https://arikleongrinberg.com/dopamine/): איך לאזן דופמין בחיי היומיום: מה זה דופמין, מה מוציא אותו מאיזון, למה קשה להפסיק לגלול, ו־7 הרגלים פשוטים שאפשר להתחיל בהם כבר היום.
 - [ביו־האקינג להורמוני המוח: סדנה לעובדים](https://arikleongrinberg.com/lectures/): ביו־האקינג להורמוני המוח: סדנה חווייתית לעובדים עם מיינדפולנס, תנועה ונשימה: יותר ריכוז ואנרגיה, פחות סטרס. לימי רווחה וגיבוש, בזום או פרונטלית.
 - [פודקאסט מדיטציה, מיינדפולנס ובודהיזם](https://arikleongrinberg.com/podcast/): הפלונטרים שבנפש: 10 שיחות קצרות של אריק לאון גרינברג על מדיטציה, מיינדפולנס, בודהיזם ופסיכולוגיה. איך משחררים כעס, השתוקקות ועייפות.
 - [מדיניות פרטיות](https://arikleongrinberg.com/privacy/): איזה מידע האתר של אריק לאון גרינברג אוסף, למה הוא משמש, מי מקבל אותו, אילו עוגיות פועלות כאן, ואיך מבקשים לעיין במידע, לתקן אותו או למחוק אותו.
 - [ריטריט יוגה ומדיטציה בבית אורן](https://arikleongrinberg.com/retreats/): ריטריט יוגה ומדיטציה בבית אורן שבכרמל: סוף שבוע של יוגה, מדיטציה, נשימות, ריקוד וסדנאות מיוחדות, עם אוכל טוב ואנשים טובים.
+- [יוגה תרפיה וטראומה](https://arikleongrinberg.com/yoga-therapy/): יוגה תרפיה עם אריק לאון גרינברג, ברמת גן או בזום: עבודה אישית ועדינה דרך הגוף והנשימה, לכאב, לשיקום ולמי שעבר טראומה. מה זה ואיך זה עובד.
+- [סדנאות יוגה בחו"ל](https://arikleongrinberg.com/yoga-workshops-abroad/): אריק לאון גרינברג מלמד סדנאות יוגה בחו"ל, באנגלית: מעברים והפוכות, מובמנט ומדיטציה, לסטודיו, לריטריטים ולפסטיבלים. עד היום בעיקר בבולגריה.
 - [שיעורים ואימונים בזום: יוגה ומדיטציה](https://arikleongrinberg.com/zoom/): שיעורים ואימונים אישיים ובקבוצות קטנות בזום עם אריק לאון גרינברג: יוגה, כושר, מדיטציה ויוגה תרפיה. מכל מקום, בשעות גמישות, בפרטיות ובנוחות של הבית.
 - [אימוני כושר בזום: אימון אישי מהבית](https://arikleongrinberg.com/zoom-fitness/): אימוני כושר בזום עם אריק לאון גרינברג, מאמן כושר מוסמך: כוח ותנועה עם משקל הגוף, נשימה וריכוז, אישי או בקבוצה קטנה, בלי ציוד ובלי נסיעות.
 - [מיינדפולנס ומדיטציה בזום](https://arikleongrinberg.com/zoom-mindfulness/): תרגול מיינדפולנס ומדיטציה בזום עם אריק לאון גרינברג, גם למתחילים: נשימה, ריכוז וכלים פשוטים לראש עמוס, באופן אישי או בקבוצה קטנה.
